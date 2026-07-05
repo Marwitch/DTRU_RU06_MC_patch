@@ -1,0 +1,24 @@
+# Build outputs
+/build/
+/dist/
+*.class
+*.jar
+
+# Minecraft and CurseForge logs/exports
+/logs/
+/crash-reports/
+*.log
+*.log.gz
+*.zip
+cf-logs-*.zip
+
+# Local run/test folders
+/run/
+/runs/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+Thumbs.db
+.DS_Store
